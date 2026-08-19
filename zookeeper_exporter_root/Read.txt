@@ -1,0 +1,6 @@
+命令使用 cd到bin目录
+./main.sh start 20000
+这里传入了两个位置变量，第一个就是启动，第二个时启动时指定exporter的端口号，后续的exporter端口好会已这个做累加，
+./stop.sh  stop
+
+脚本刚学，还需完善
