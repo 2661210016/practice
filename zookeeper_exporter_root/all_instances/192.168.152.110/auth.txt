@@ -1,3 +1,0 @@
-[zookeeper]
-ip=192.168.152.110
-exporter_port=20001
