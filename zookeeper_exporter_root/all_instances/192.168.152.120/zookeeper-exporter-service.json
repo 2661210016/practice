@@ -1,0 +1,17 @@
+{
+  "ID": "zookeeper-exporter-20002",
+  "Name": "zookeeper-exporter",
+  "Address": "192.168.152.130",
+  "Port": 20002,
+  "Meta": {
+    "module_en": "pay_system",
+    "module_cn": "支付系统",
+    "ci_name": "dong-02",
+    "zk_host": "192.168.152.120"
+  },
+  "Check": {
+    "HTTP": "http://192.168.152.130:20002/metrics",
+    "Interval": "10s",
+    "Timeout": "5s"  
+  }
+}
